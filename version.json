@@ -1,0 +1,8 @@
+{
+  "versionCode": 9,
+  "versionName": "1.2",
+  "apkUrl": "https://raw.githubusercontent.com/tarbiyahdevelopment/radio-tarbiyah-broadcaster/main/RadioTarbiyah-Broadcaster.apk.b64",
+  "notes": "Perbaikan slider volume mic (sekarang benar-benar bekerja), tombol Jeda rekam untuk istirahat kajian tanpa jeda kosong di file, dan pemberitahuan update otomatis dari GitHub.",
+  "sha256": "a65d4cf3042f257d041b60b17585366e3cd8037067866cb3434354cc426e4021",
+  "size": 768348
+}
