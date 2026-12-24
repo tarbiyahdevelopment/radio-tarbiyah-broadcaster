@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.3",
+  "versionCode": 11,
+  "versionName": "1.4",
   "apkUrl": "https://raw.githubusercontent.com/tarbiyahdevelopment/radio-tarbiyah-broadcaster/main/RadioTarbiyah-Broadcaster.apk.b64",
-  "notes": "Perbaikan AAC agar siaran kembali normal seperti sebelumnya (di 1.2 siaran AAC tersambung tapi suara tidak sampai ke pendengar). Ditambah pengawas aliran data: bila encoder macet, aplikasi memberi tahu dan menyarankan ganti encoder di menu Audio.",
-  "sha256": "a0a8ffcabb08ef70290d82a40a2edbfb5096f6c2f830984f6392051a536cc8f2",
+  "notes": "Perbaikan format AAC agar siaran AAC mengambil alih AutoDJ dan muncul di pendengar (judul panel sudah berubah di 1.3 tapi siaran belum muncul). Ditambah penunjuk Data terkirim di dashboard saat ON AIR.",
+  "sha256": "f0658805c85d58da7135eb8322b4554a76ec9eb45fada4660f3a2384000f9432",
   "size": 772444
 }
