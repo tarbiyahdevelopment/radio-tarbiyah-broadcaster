@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "1.6",
+  "versionCode": 14,
+  "versionName": "1.7",
   "apkUrl": "https://raw.githubusercontent.com/tarbiyahdevelopment/radio-tarbiyah-broadcaster/main/RadioTarbiyah-Broadcaster.apk.b64",
-  "notes": "Durasi siaran berhenti dan kembali 0 bila terputus/menyambung ulang, mulai lagi dari 0 setelah tersambung. Sakelar Efek di menu Audio (mati = mic mentah). Preset Custom tersimpan otomatis setiap slider digeser, lima preset sebaris, label slider polos Low/Mid/Hi. Judul yang diedit saat terputus terkirim otomatis setelah tersambung lagi. Tuning Penyiar untuk kajian: empuk, artikulasi jelas, krenyes tanpa desis tajam.",
-  "sha256": "3285823dbf6981ab0ad53b0971740545149c703eadfc7095ac9194ef1ed65c16",
-  "size": 776540
+  "notes": "Encoder MP3 saja: pilihan AAC dihapus sementara karena masih bermasalah, pengaturan AAC lama otomatis berubah menjadi MP3. Bagikan pemberitahuan kajian dan rekaman sekarang bisa ke WhatsApp atau Telegram. Ikon bagikan rekaman diperbagus dengan panah melengkung.",
+  "sha256": "2a3e60558fe7ff91e782414ff0e1a7f5192651e53ef369ebb3da38e9f0f86087",
+  "size": 776618
 }
