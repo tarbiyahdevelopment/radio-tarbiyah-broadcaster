@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "1.5",
+  "versionCode": 13,
+  "versionName": "1.6",
   "apkUrl": "https://raw.githubusercontent.com/tarbiyahdevelopment/radio-tarbiyah-broadcaster/main/RadioTarbiyah-Broadcaster.apk.b64",
-  "notes": "Siaran mengalir penuh sejak awal (data terkirim dijaga sesuai bitrate, playlist saja tanpa mic pun muncul di pendengar). Mic otomatis menyala saat aplikasi dibuka; play playlist otomatis mematikan mic, pause playlist otomatis menyalakan mic, menyalakan mic otomatis mem-pause playlist. Tombol Mute dihilangkan. Dashboard menampilkan data terkirim beserta lajunya (KB/detik).",
-  "sha256": "f40ca295a80a1c163c81ebb5cca23a36f3c8dc2c70eaa49496026d67635521a9",
-  "size": 772444
+  "notes": "Durasi siaran berhenti dan kembali 0 bila terputus/menyambung ulang, mulai lagi dari 0 setelah tersambung. Sakelar Efek di menu Audio (mati = mic mentah). Preset Custom tersimpan otomatis setiap slider digeser, lima preset sebaris, label slider polos Low/Mid/Hi. Judul yang diedit saat terputus terkirim otomatis setelah tersambung lagi. Tuning Penyiar untuk kajian: empuk, artikulasi jelas, krenyes tanpa desis tajam.",
+  "sha256": "3285823dbf6981ab0ad53b0971740545149c703eadfc7095ac9194ef1ed65c16",
+  "size": 776540
 }
