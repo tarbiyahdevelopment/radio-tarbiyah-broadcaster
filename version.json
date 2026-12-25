@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "1.7",
+  "versionCode": 15,
+  "versionName": "1.8",
   "apkUrl": "https://raw.githubusercontent.com/tarbiyahdevelopment/radio-tarbiyah-broadcaster/main/RadioTarbiyah-Broadcaster.apk.b64",
-  "notes": "Encoder MP3 saja: pilihan AAC dihapus sementara karena masih bermasalah, pengaturan AAC lama otomatis berubah menjadi MP3. Bagikan pemberitahuan kajian dan rekaman sekarang bisa ke WhatsApp atau Telegram. Ikon bagikan rekaman diperbagus dengan panah melengkung.",
-  "sha256": "2a3e60558fe7ff91e782414ff0e1a7f5192651e53ef369ebb3da38e9f0f86087",
-  "size": 776618
+  "notes": "Penyempurnaan tampilan: dialog Bagikan ke berikon WhatsApp/Telegram; menu Pengaturan menjadi Tentang (tombol Cek update dan tulisan versi lama dihapus); template judul dan daftar rekaman memakai tombol titik tiga tegak dengan pilihan ikon+tulisan, judul rekaman maksimal 2 baris, ikon bagikan panahnya ke kanan; bitrate tersimpan otomatis tanpa tombol Simpan, bitrate rekaman pindah ke menu Audio di bawah bitrate siaran, connect otomatis pindah ke menu Saluran.",
+  "sha256": "fdc217a95e6ea4b965fb8068ef328b875356399693181bd3fa847433900aaf77",
+  "size": 781014
 }
