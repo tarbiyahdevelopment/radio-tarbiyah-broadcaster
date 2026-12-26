@@ -1,9 +1,9 @@
 {
-  "versionCode": 106,
-  "versionName": "1.0.6",
+  "versionCode": 107,
+  "versionName": "1.0.7",
   "url": "https://raw.githubusercontent.com/tarbiyahdevelopment/radio-tarbiyah-broadcaster/main/RadioTarbiyah-Laptop-linux.AppImage.b64",
   "encoding": "base64",
-  "sha256": "f13cbbc52ce924db0b5fc8bae5891de807fa4bacd8ed09478e3da460a2b87f71",
+  "sha256": "3e88d89a89fed13303c3f87e9e2e6180d80c6774fd4b7c59cbe55a6e8efddc34",
   "size": 3635704,
-  "notes": "Headset colok tidak blank dan pindah otomatis, monitor mati saat dibuka, header oranye, playlist mengulang ke nomor 1 dengan durasi, Krenyes/Gema lebih terasa, codec siaran dan rekaman terpisah di Audio, edit saluran lebih rapi, folder rekaman bisa diganti."
+  "notes": "Judul LIVE tidak ditimpa AutoDJ, AAC 44,1 kHz, Krenyes/Gema terasa, urutan playlist bisa diatur, kotak centang bergaris, Rekaman tersimpan lega, Tentang bersih dengan Cek update di sebelah versi."
 }
