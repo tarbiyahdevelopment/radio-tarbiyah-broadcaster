@@ -1,9 +1,9 @@
 {
-  "versionCode": 105,
-  "versionName": "1.0.5",
+  "versionCode": 106,
+  "versionName": "1.0.6",
   "url": "https://raw.githubusercontent.com/tarbiyahdevelopment/radio-tarbiyah-broadcaster/main/RadioTarbiyah-Laptop-linux.AppImage.b64",
   "encoding": "base64",
-  "sha256": "1a54b8da8412b5d60cee3f2cdb127e79a230beecf5fcbfcaba70e10ba31f82da",
-  "size": 3619320,
-  "notes": "Data terkirim tepat di bawah baris ON AIR - Terhubung ke server, plus semua perbaikan 1.0.4: volume/Krenyes/Gema mic dan playlist, suara profesional jernih empuk, tombol pro, mode Terang kontras, Radio Tarbiyah 1-5 tanpa nama tempat."
+  "sha256": "f13cbbc52ce924db0b5fc8bae5891de807fa4bacd8ed09478e3da460a2b87f71",
+  "size": 3635704,
+  "notes": "Headset colok tidak blank dan pindah otomatis, monitor mati saat dibuka, header oranye, playlist mengulang ke nomor 1 dengan durasi, Krenyes/Gema lebih terasa, codec siaran dan rekaman terpisah di Audio, edit saluran lebih rapi, folder rekaman bisa diganti."
 }
