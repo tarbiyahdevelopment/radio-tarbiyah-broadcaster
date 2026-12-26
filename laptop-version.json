@@ -1,9 +1,9 @@
 {
-  "versionCode": 102,
-  "versionName": "1.0.2",
+  "versionCode": 103,
+  "versionName": "1.0.3",
   "url": "https://raw.githubusercontent.com/tarbiyahdevelopment/radio-tarbiyah-broadcaster/main/RadioTarbiyah-Laptop-linux.AppImage.b64",
   "encoding": "base64",
-  "sha256": "21a41a1293aa5d263e50ceeafaad56e639e3f558208843afd18e0bfe05c29704",
-  "size": 3619320,
-  "notes": "Tampilan kecil ringkas seperti BUTT/Winamp berwarna oranye, garis ketik jelas terlihat, indikator audio tidak mengganggu statistik, jendela bisa dipindah dan posisinya diingat, seret file ke playlist, dan update otomatis mulai versi ini."
+  "sha256": "df83c9a96e3c7f25e5dbcd495530d554c3e36117a64468ec9287fe4d9ecd11fc",
+  "size": 3615224,
+  "notes": "Tampilan Konsol Gelap + mode Terang, nama Radio Tarbiyah 1-5, seret jendela stabil, efek hanya Krenyes dan Gema, menu disederhanakan."
 }
