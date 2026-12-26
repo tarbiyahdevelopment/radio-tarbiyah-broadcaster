@@ -1,9 +1,9 @@
 {
-  "versionCode": 103,
-  "versionName": "1.0.3",
+  "versionCode": 105,
+  "versionName": "1.0.5",
   "url": "https://raw.githubusercontent.com/tarbiyahdevelopment/radio-tarbiyah-broadcaster/main/RadioTarbiyah-Laptop-linux.AppImage.b64",
   "encoding": "base64",
-  "sha256": "df83c9a96e3c7f25e5dbcd495530d554c3e36117a64468ec9287fe4d9ecd11fc",
-  "size": 3615224,
-  "notes": "Tampilan Konsol Gelap + mode Terang, nama Radio Tarbiyah 1-5, seret jendela stabil, efek hanya Krenyes dan Gema, menu disederhanakan."
+  "sha256": "1a54b8da8412b5d60cee3f2cdb127e79a230beecf5fcbfcaba70e10ba31f82da",
+  "size": 3619320,
+  "notes": "Data terkirim tepat di bawah baris ON AIR - Terhubung ke server, plus semua perbaikan 1.0.4: volume/Krenyes/Gema mic dan playlist, suara profesional jernih empuk, tombol pro, mode Terang kontras, Radio Tarbiyah 1-5 tanpa nama tempat."
 }
